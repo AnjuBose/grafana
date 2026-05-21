@@ -47,3 +47,10 @@ resource "grafana_rule_group" "alerts" {
     is_paused = false
   }
 }
+resource "grafana_contact_point" "email" {
+  name = "email-alerts"
+
+  email {
+    addresses = ["admin@example.com"]
+  }
+}
