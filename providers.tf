@@ -10,7 +10,7 @@ terraform {
 }
 
 provider "grafana" {
-    url = "https://anjuboseac.grafana.net/"
-    auth = "glsa_156mZOtLekFaCUceg7gAEsNWaFjKAV1C_b9a2c9eb"
+    url =  var.grafana_url
+    auth =  var.grafana_token
     # configure url/token via variables or environment
 }
