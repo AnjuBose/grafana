@@ -11,6 +11,6 @@ terraform {
 
 provider "grafana" {
     url =  var.grafana_url
-    auth =  var.grafana_token
+    auth = var.grafana_token
     # configure url/token via variables or environment
 }
