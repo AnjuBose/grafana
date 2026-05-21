@@ -51,6 +51,6 @@ resource "grafana_contact_point" "email" {
   name = "email-alerts"
 
   email {
-    addresses = ["admin@example.com"]
+    addresses = ["anjuboseac@gmail.com"]
   }
 }
