@@ -54,3 +54,16 @@ resource "grafana_contact_point" "email" {
     addresses = ["anjuboseac@gmail.com"]
   }
 }
+resource "grafana_folder" "integration" {
+  title = local.integration_folder
+}
+
+resource "grafana_dashboard" "integration_dashboards" {
+  for_each = toset(var.dashboard_files)
+
+  folder = grafana_folder.integration.id
+
+  config_json = file(each.value)
+
+  overwrite = true
+}
