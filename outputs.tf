@@ -3,7 +3,6 @@
 #
 # Exposes all read-only attributes returned by grafana_cloud_integration:
 #   dashboard_folder   – The dashboard folder associated with this integration
-#   installation_id    – The Terraform resource ID for this integration
 #   installed_version  – The version of the installed integration
 #   latest_version     – The latest version available for this integration
 #   name               – The display name of the integration
@@ -16,7 +15,6 @@ output "integrations" {
       slug               = r.slug
       alerts_enabled     = r.alerts_enabled
       name               = r.name
-      installation_id    = r.installation_id
       installed_version  = r.installed_version
       latest_version     = r.latest_version
       dashboard_folder   = r.dashboard_folder
@@ -31,10 +29,6 @@ output "dashboard_folders" {
   value       = { for slug, r in grafana_cloud_integration.this : slug => r.dashboard_folder }
 }
 
-output "installation_ids" {
-  description = "Map of slug → installation_id for each integration."
-  value       = { for slug, r in grafana_cloud_integration.this : slug => r.installation_id }
-}
 
 output "installed_versions" {
   description = "Map of slug → installed_version for each integration."
