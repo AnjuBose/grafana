@@ -1,11 +1,11 @@
-/*variable "grafana_url" {}
+variable "grafana_url" {}
 
 variable "grafana_token" {
   sensitive = true
 }
 
 
-variable "grafana_auth" {
+/*variable "grafana_auth" {
   description = "Grafana Cloud API token"
   type        = string
   sensitive   = true

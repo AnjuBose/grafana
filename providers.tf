@@ -1,14 +1,12 @@
 // ...existing code...
 terraform {
-    required_version = ">= 1.0"
-    required_providers {
-        grafana = {
-            source  = "grafana/grafana"
-            version = "~> 1.0"
-        }
+  required_providers {
+    grafana = {
+      source  = "grafana/grafana"
+      version = ">= 3.7.0"   # grafana_cloud_integration requires 3.7+
     }
+  }
 }
-
 provider "grafana" {
     url =  var.grafana_url
     auth = var.grafana_token
