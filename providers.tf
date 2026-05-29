@@ -3,7 +3,7 @@ terraform {
   required_providers {
     grafana = {
       source  = "grafana/grafana"
-      version = "~> 4.0"   # grafana_cloud_integration requires 3.7+
+      version = ">= 4.31.1"   # grafana_cloud_integration requires 3.7+
     }
   }
 }
